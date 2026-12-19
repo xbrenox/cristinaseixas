@@ -9,8 +9,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Cris">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
 <meta name="claude:search" content="Calculadora de custo e preço para artesanato em cerâmica fria e decoupage. Cadastre materiais, etapas de trabalho, peso da massa e dificuldade artística; o preço de venda e o lucro por hora aparecem na hora. Gera também um catálogo com pedido por WhatsApp. Tons de terracota e creme.">
 <style>
 :root{--terra:#B26256;--terra-esc:#7A463A;--creme:#F8F1E7;--rosa:#E8D9C5;--salvia:#7A8F78;--tinta:#3A2E2A;--suave:#7A6A60;--linha:#E2D2BC;--ent:#FFFDF8;--ruim:#B00020;--bom:#2E7D32}
@@ -777,7 +777,7 @@ function iniciar(d){
   if(semArmazenamento)toast("Este navegador não guarda os dados sozinho: use “Salvar backup”.");
 }
 if(window.claude?.hot?.ready)window.claude.hot.ready(d=>iniciar(d));else iniciar(null);
-window.VERSAO_APP="98e9c0d0";
+window.VERSAO_APP="0c436974";
 if("serviceWorker" in navigator && location.protocol!=="file:"){
   let recarregar=false;
   const aviso=reg=>{

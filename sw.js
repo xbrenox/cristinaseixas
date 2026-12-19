@@ -1,7 +1,7 @@
 // Service worker do app da Cris. VERSAO muda sozinha quando o index.html muda.
-const VERSAO = "98e9c0d0";
+const VERSAO = "0c436974";
 const CACHE = "cris-" + VERSAO;
-const ARQUIVOS = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
+const ARQUIVOS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS))));
 self.addEventListener("activate", e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("cris-") && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())
